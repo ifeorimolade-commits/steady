@@ -14,6 +14,10 @@ A small SwiftUI lab for testing two ways people with limited movement select thi
 
 ## Demo
 
+https://github.com/user-attachments/assets/e9de333a-6ec0-4ccb-be99-c4d959fbefa3
+
+
+
 A 30 second walkthrough: dwell selections, switch scanning, the Tune panel, then dwell again after tuning.
 
 ## A first test
